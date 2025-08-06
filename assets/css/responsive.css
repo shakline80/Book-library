@@ -1,0 +1,1765 @@
+/* XL Device :1600px. */
+@media (min-width: 1600px) and (max-width: 1700px) {
+    .searchbar {
+        width: 470px;
+    }
+    .header-top-area {
+        padding: 15px 0px;
+    }
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* XL Device :1200px. */
+@media (min-width: 1450px) and (max-width: 1599px) {
+     .searchbar {
+        width: 450px;
+        margin-right: 10px;
+    }
+    .mainmenu ul li {
+        margin: 0 15px;
+    }
+    .mainmenu ul li a {
+        letter-spacing: 0;
+        font-size: 15px;
+    }
+    .login_option a {
+        padding: 14px 20px;
+        letter-spacing: 0;
+        margin-left: 5px;
+        font-size: 16px;
+    }
+    .logo img {
+        width: 95px;
+    }
+    .footer-link li a {
+        font-size: 16px;
+    }
+    .social-link ul li a {
+        width: 50px;
+        height: 48px;
+        line-height: 48px;
+        font-size: 18px;
+    }
+    .social-link {
+        margin-top: 70px;
+    }
+    .filter-accordion ul li a.toggle {
+        font-size: 20px;
+    }
+    .header-top-area {
+        background: #1B3638;
+        padding: 15px 0px;
+    }
+
+
+
+
+
+
+
+
+}
+
+
+
+
+@media (min-width: 1300px) and (max-width: 1449px) {
+    .searchbar {
+        width: 350px;
+        margin-right: 10px;
+    }
+    .mainmenu ul li {
+        margin: 0 15px;
+    }
+    .mainmenu ul li a {
+        letter-spacing: 0;
+        font-size: 15px;
+    }
+    .login_option a {
+        padding: 14px 16px;
+        letter-spacing: 0;
+        margin-left: 5px;
+        font-size: 15px;
+    }
+    .logo img {
+        width: 90px;
+    }
+    .footer-link li a {
+        font-size: 16px;
+    }
+    .social-link ul li a {
+        width: 50px;
+        height: 48px;
+        line-height: 48px;
+        font-size: 18px;
+    }
+    .social-link {
+        margin-top: 70px;
+    }
+    .hero-text h1 {
+        font-size: 60px;
+    }
+    .hero-text h4 {
+        font-size: 28px;
+    }
+    .hero-slider {
+        height: 550px;
+    }
+    .hero-text p {
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+    .hero-text p br {
+        display: none;
+    }
+    .hero-item {
+        padding: 35px 40px;
+    }
+    .best-seller-item h2 {
+        font-size: 36px;
+    }
+    .best-seller-slider {
+        height: 550px;
+    }
+    .best-seller-item {
+        max-width: 220px;
+        padding: 0 15px;
+    }
+    .best-seller-item a {
+        width: 170px;
+        height: 50px;
+        font-size: 16px;
+        line-height: 50px;
+        margin-top: 15px;
+    }
+    .best-seller-item span {
+        font-size: 12px;
+    }
+    .pbook-text h4 {
+        font-size: 18px;
+        letter-spacing: 0;
+    }
+    .pbook-text a {
+        font-size: 16px;
+    }
+    h5.review-txt {
+        font-size: 16px;
+    }
+    .newbokk-title h2 {
+        font-size: 40px;
+    }
+    .newbokk-title {
+        margin-bottom: 25px;
+    }
+
+    .more-btn {
+        display: inline-block;
+        width: 100%;
+    }
+    .most-content p {
+        font-size: 16px;
+        line-height: 22px;
+        letter-spacing: 0;
+    }
+    .read-btn .common-btn {
+        padding: 14px 35px;
+        font-size: 16px;
+    }
+    .binfo h5 {
+        font-size: 16px;
+    }
+    .book_info {
+        margin: 15px 0;
+    }
+    .popularBook-main {
+        padding-bottom: 88px;
+    }
+    .footer_widget_two {
+        width: 42%;
+    }
+    .footer-widget_three {
+        width: 18%;
+    }
+    .logo {
+        margin-right: 20px;
+    }
+    .filter-accordion ul li a.toggle {
+        font-size: 20px;
+    }
+    .header-top-area {
+        padding: 15px 0px;
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/* LG Device :1200px. */
+@media (min-width: 1200px) and (max-width: 1299px) {
+    .header-top-area {
+        background: #1B3638;
+        padding: 15px 0px;
+    }
+    .searchbar {
+        width: 300px;
+        margin-right: 10px;
+        height: 50px;
+    }
+    .mainmenu ul li {
+        margin: 0 12px;
+    }
+    .mainmenu ul li a {
+        letter-spacing: 0;
+        font-size: 14px;
+    }
+    .login_option a {
+        padding: 14px 16px;
+        letter-spacing: 0;
+        margin-left: 5px;
+        font-size: 15px;
+    }
+    .logo img {
+        width: 80px;
+    }
+    .footer-link li a {
+        font-size: 16px;
+    }
+    .social-link ul li a {
+        width: 50px;
+        height: 48px;
+        line-height: 48px;
+        font-size: 18px;
+    }
+    .social-link {
+        margin-top: 70px;
+    }
+    .hero-text h1 {
+        font-size: 50px;
+    }
+    .hero-text h4 {
+        font-size: 24px;
+    }
+    .hero-slider {
+        height: 550px;
+    }
+    .hero-text p {
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+    .hero-text p br {
+        display: none;
+    }
+    .hero-item {
+        padding: 35px 40px;
+    }
+    .best-seller-item h2 {
+        font-size: 32px;
+    }
+    .best-seller-slider {
+        height: 550px;
+    }
+    .best-seller-item {
+        max-width: 200px;
+        padding: 0 15px;
+    }
+    .best-seller-item a {
+        width: 160px;
+        height: 50px;
+        font-size: 16px;
+        line-height: 50px;
+        margin-top: 15px;
+    }
+    .best-seller-item span {
+        font-size: 12px;
+    }
+    .pbook-text h4 {
+        font-size: 18px;
+        letter-spacing: 0;
+    }
+    .pbook-text a {
+        font-size: 16px;
+    }
+    h5.review-txt {
+        font-size: 16px;
+    }
+    .newbokk-title h2 {
+        font-size: 40px;
+    }
+    .newbokk-title {
+        margin-bottom: 25px;
+    }
+
+    .more-btn {
+        display: inline-block;
+        width: 100%;
+    }
+    .most-content p {
+        font-size: 16px;
+        line-height: 22px;
+        letter-spacing: 0;
+    }
+    .read-btn .common-btn {
+        padding: 14px 35px;
+        font-size: 16px;
+    }
+    .binfo h5 {
+        font-size: 16px;
+    }
+    .book_info {
+        margin: 15px 0;
+    }
+    .popularBook-main {
+        padding-bottom: 88px;
+    }
+    .footer_widget_two {
+        width: 42%;
+    }
+    .footer-widget_three {
+        width: 18%;
+    }
+    .logo {
+        margin-right: 20px;
+    }
+    .overview_text h2 {
+        font-size: 26px;
+    }
+    .popularBook-main {
+        padding: 60px 40px;
+        padding-bottom: 100px;
+    }
+    .most-readInfo {
+        padding: 20px;
+    }
+    .most-content h3 {
+        font-size: 28px;
+    }
+    .copyright ul li a {
+        font-size: 16px;
+    }
+    .copyright p {
+        font-size: 16px;
+    }
+    .searchbar input {
+        padding: 12px;
+        font-size: 14px;
+    }
+    .filter_ul ul li a {
+        font-size: 16px;
+    }
+    .filter-accordion ul li a.toggle {
+        padding: 16px 20px;
+        font-size: 20px;
+    }
+    .goods-title h2 {
+        font-size: 36px;
+    }
+    .reset-btn a {
+        padding: 15px;
+        width: 100%;
+        font-size: 16px;
+    }
+    .pagination ul li a {
+        padding: 13px 24px;
+        font-size: 16px;
+    }
+    .banner-text h2 {
+        font-size: 60px;
+    }
+    .banner-text p {
+        font-size: 24px;
+    }
+    .banner-wrapper {
+        height: 350px;
+    }
+    .book-recource h4 {
+        padding: 18px 20px;
+        font-size: 22px;
+    }
+
+
+
+
+}
+ 
+
+
+
+
+
+
+
+
+/* LG Device :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+  
+    .header-top-area {
+        padding: 15px 0px;
+    }
+    .hero-item {
+        padding: 25px 30px;
+    }
+    .hero-text h1 {
+        font-size: 50px;
+    }
+    .hero-text h4 {
+        font-size: 24px;
+    }
+    .hero-text p {
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+    .hero-text p br{
+        display: none;
+    }
+    .hero-slider {
+        height: 500px;
+    }
+    .best-seller-item h2 {
+        font-size: 28px;
+    }
+    .best-seller-item a {
+        width: 130px;
+        height: 45px;
+        font-size: 15px;
+        line-height: 44px;
+    }
+    .overview_text h2 {
+        font-size: 22px;
+    }
+    .overview_text h2 br {
+        display: none;
+    }
+    .common-btn {
+        font-size: 16px;
+    }
+    .overthumb {
+        height: 320px;
+        border-radius: 12px;
+    }
+    .overview_text {
+        padding: 15px;
+    }
+    .popularBook-main {
+        padding: 50px 25px;
+        padding-bottom: 100px;
+    }
+    .popularbook-slider .owl-prev {
+        left: 29%;
+    }
+    .popularbook-slider .owl-next {
+        right: 30%;
+    }
+    .pbook-text h4 {
+        font-size: 18px;
+    }
+    h5.review-txt {
+        font-size: 15px;
+    }
+    .newbokk-title h2 {
+        font-size: 40px;
+    }
+    .newbokk-title {
+        margin-bottom: 30px;
+    }
+    .more-btn {
+        display: inline-block;
+        width: 100%;
+    }
+    .most-readInfo {
+        border-radius: 15px;
+        padding: 20px;
+    }
+    .most-content h3 {
+        font-size: 25px;
+    }
+    .most-content p {
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0;
+    }
+    .book_info {
+        margin: 15px 0;
+    }
+    .area-title h2 {
+        font-size: 36px;
+    }
+    .footer_widget_one {
+        padding-right: 40px;
+        width: 38%;
+    }
+    .social-link ul li a {
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        font-size: 16px;
+    }
+    .footer-link li a {
+        font-size: 16px;
+    }
+    .footer_widget_two h4 {
+        font-size: 18px;
+    }
+    .footer-widget_three {
+        width: 17%;
+    }
+    .common-btn {
+        padding: 14px 25px;
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+    .appbtn a i {
+        margin-right: 10px;
+    }
+    .social-link {
+        margin-top: 50px;
+    }
+    .tab-menu ul li a {
+        font-size: 16px;
+    }
+    .best-seller-slider {
+        height: 500px;
+    }
+    .best-seller-item {
+        max-width: 160px;
+        padding: 0 10px;
+    }
+    .hero-right {
+        padding-left: 0;
+    }
+    .best-sell-slider .owl-nav div {
+        width: 28px;
+        height: 28px;
+        line-height: 28px;
+        font-size: 20px;
+    }
+    .best-seller-item p {
+        letter-spacing: 0;
+        font-size: 14px;
+    }
+    .best-seller-item span {
+        font-size: 11px;
+    }
+    .popular-newbook-warp .owl-nav div {
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        font-size: 28px;
+    }
+    .best-seller-item h4 {
+        font-size: 18px;
+    }
+    .logo img {
+        width: 90px;
+    }
+    .copyright ul li a {
+        font-size: 16px;
+    }
+    .copyright p {
+        font-size: 16px;
+    }
+    .book-recource h4 {
+        padding: 18px 20px;
+        font-size: 22px;
+    }
+    .banner-wrapper {
+        height: 300px;
+        padding: 0px 35px;
+    }
+    .banner-text h2 {
+        font-size: 50px;
+    }
+    .banner-text p {
+        font-size: 25px;
+    }
+    .filter-accordion ul li a.toggle {
+        font-size: 18px;
+    }
+    .filter_ul ul li a {
+        font-size: 16px;
+    }
+    .reset-btn a {
+        font-size: 16px;
+    }
+    .view-btn a {
+        font-size: 16px;
+    }
+    .pagination ul li a {
+        padding: 14px 22px;
+        font-size: 16px;
+        border-radius: 12px;
+    }
+
+
+
+
+
+
+
+}
+ 
+
+/*  Device :1199px. */
+@media only screen and (max-width: 1199px) {
+
+    .mainmenu {
+        display: none;
+    }
+    .searchbar {
+        display: none;
+    }
+
+    .login_option {
+        display: none;
+    }
+    .menu_trigger {
+        width: 40px;
+        cursor: pointer;
+        display: inline-block;
+    }
+    .responsive_header {
+        display: flex;
+        align-items: center;
+    }
+    .expanded ul {
+        display: none;
+    }
+    .slideMenu {
+        display: block;
+    }
+    .slideMenu {
+        width: 96%;
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px #00000024;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        top: 15px;
+        z-index: 999999;
+        transform: translateX(-50%);
+        transition: .3s;
+        height: 96%;
+        visibility: hidden;
+        opacity: 0;
+        overflow: auto;
+    }
+    .slideMenu.active {
+        opacity: 1;
+        visibility: visible;
+    }
+    .close_x {
+        width: 34px;
+        height: 34px;
+        display: inline-block;
+        background: #0A9852;
+        text-align: center;
+        line-height: 34px;
+        font-size: 18px;
+        color: #fff;
+        border-radius: 100%;
+        cursor: pointer;
+        position: fixed;
+        right: 10px;
+        top: 10px;
+    }
+    .headerTop-right {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 35px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid #eee;
+        margin-bottom: 25px;
+    }
+    .slideMenu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        padding-top: 0;
+    }
+
+    .slideMenu ul li {
+        display: block;
+        margin: 20px 0;
+        
+    }
+    li.expanded ul {
+        margin-left: 15px !important;
+    }
+    .expanded ul {
+        display: none;
+    }
+    li.expanded i {
+        margin-left: 5px !important;
+    }
+    li.expanded ul li a {
+        font-size: 16px !important;
+    }
+    .cart_dropdown {
+        left: 0;
+        right: unset;
+    }
+    .slideMenu ul li a {
+        color: #1B3638;
+        font-size: 18px;
+        transition: .3s;
+        padding: 5px 0;
+    }
+    .slideMenu ul li a:hover, .slideMenu ul li a.all {
+        color: #000000;
+    }
+    .slideMenu ul li a.active {
+        font-weight: 500;
+        color: #000;
+    }
+    .search-bar input {
+        height: 60px;
+        font-size: 16px;
+        width: 100%;
+    }
+    .search-bar {
+        position: relative;
+        margin-left: 0;
+    }
+    .headerTop-left {
+        padding-top: 10px;
+        border-top: 1px solid #CBCBCB;
+        margin-top: 30px;
+    }
+    .headerTop-left ul li {
+        display: inline-block;
+        margin-right: 20px;
+    }
+    .slideMenu ul li a {
+        font-size: 18px;
+        padding: 3px 0;
+    }
+    .slideMenu {
+        display: block;
+    }
+    .header-top-area {
+        padding: 15px 0px;
+    }
+    .slideMenu ul li ul li {
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+/* Device :991px. */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .header-top-area {
+        padding: 15px 0px;
+    }
+    .header-top-left ul li {
+        font-size: 15px;
+        letter-spacing: 0;
+    }
+    .header-top-right ul li a {
+        font-size: 15px;
+    }
+    .logo img {
+        width: 80px;
+    }
+    .hero-victor {
+        display: none;
+    }
+    .hero-item {
+        padding: 30px 25px;
+    }
+    .hero-text {
+        width: 100%;
+        float: left;
+    }
+    .hero-text h1 {
+        font-size: 50px;
+    }
+    .hero-text h4 {
+        font-size: 20px;
+    }
+    .hero-text p {
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+    .hero-slider .owl-controls {
+        bottom: 0;
+        padding: 30px 25px;
+    }
+    .hero-slider {
+        height: 500px;
+    }
+    .hero-left {
+        width: 68%;
+    }
+    .hero-btn a {
+        font-size: 16px;
+    }
+    .hero-right {
+        width: 32%;
+        height: 100%;
+        padding-left: 0;
+    }
+    .best-seller-item h2 {
+        font-size: 30px;
+    }
+    .best-seller-item a {
+        width: 140px;
+        height: 48px;
+        font-size: 16px;
+        line-height: 45px;
+    }
+    .best-seller-item {
+        max-width: 165px;
+        padding: 0 10px;
+    }
+    .best-seller-item p {
+        letter-spacing: 0;
+        font-size: 14px;
+    }
+    .best-seller-item h4 {
+        font-size: 18px;
+    }
+    .best-seller-item span {
+        font-size: 11px;
+    }
+    .best-seller-slider {
+        height: 500px;
+    }
+    .best-sell-slider .owl-nav div {
+        width: 26px;
+        height: 26px;
+        line-height: 26px;
+        font-size: 22px;
+    }
+    .best-sell-slider .owl-prev {
+        left: -34px;
+    }
+    .best-sell-slider .owl-next {
+        right: -34px;
+    }
+    .tab-menu ul li a {
+        text-decoration: none;
+        padding: 14px 32px;
+        border-radius: 12px;
+        font-size: 16px;
+    }
+    .tab-menu ul li {
+        margin: 0 5px;
+    }
+    .overview_text {
+        padding-right: 0px;
+        padding-left: 10px;
+    }
+    .overview_text h2 {
+        font-size: 22px;
+    }
+    .overview_text h2  br{
+       display: none;
+    }
+    .overview_text p {
+        line-height: 18px;
+        font-size: 14px;
+    }
+    .common-btn {
+        padding: 14px 30px;
+        font-size: 16px;
+    }
+    .overthumb {
+        height: 350px;
+    }
+    .overview-warp {
+        padding: 0 20px;
+    }
+    .popularBook-main {
+        padding: 70px 25px;
+        padding-bottom: 100px;
+        border-radius: 20px;
+    }
+    .newbokk-title h2 {
+        font-size: 36px;
+    }
+    .newBook-wrapper {
+        grid-template-columns: repeat(4, auto);
+        grid-gap: 12px;
+    }
+    .newBook-wrapper .pbook-text h4 {
+        font-size: 15px;
+    }
+    .newBook-wrapper h5.review-txt {
+        font-size: 15px;
+    }
+    .most-readWarp {
+        width: 100%;
+        float: left;
+        padding-right: 0;
+        margin-bottom: 35px;
+    }
+    .most-content p {
+        font-size: 16px;
+        line-height: 22px;
+        letter-spacing: 0;
+    }
+    .most-readInfo {
+        padding: 25px;
+    }
+    .most-content h3 {
+        font-size: 28px;
+    }
+    .binfo h5 {
+        font-size: 16px;
+    }
+    .binfo span {
+        font-size: 14px;
+    }
+    .book_info {
+        width: 100%;
+        margin: 15px 0;
+    }
+    .most-More {
+        grid-template-columns: repeat(2, auto);
+        grid-gap: 25px;
+        padding-left: 0px;
+        width: 100%; 
+    }
+    .footer-main {
+        padding: 40px 15px;
+    }
+    .footer_widget_one {
+        width: 100%;
+        padding-right: 0;
+        float: none;
+    }
+    .social-link {
+        margin-top: 40px;
+        margin-bottom: 50px;
+    }
+    .social-link ul li a {
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        font-size: 16px;
+    }
+    .footer_widget_two {
+        width: 70%;padding: 0;
+    }
+    .footer-widget_three {
+        width: 30%;
+        float: left;
+    }
+    .footer-link li a {
+        font-size: 16px;
+    }
+    .area-title h2 {
+        font-size: 32px;
+    }
+    .popular-newbook-warp .owl-nav div {
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        font-size: 28px;
+        border-radius: 100%;
+        transition: .3s;
+    }
+    .popularbook-slider .owl-dots div {
+        width: 14px;
+        height: 14px;
+        margin: 0 5px;
+    }
+    .popularbook-slider .owl-nav div {
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        font-size: 27px;
+    }
+    .popularbook-slider .owl-prev {
+        left: 22%;
+    }
+    .popularbook-slider .owl-next {
+        right: 23%;
+    }
+    .popularbook-slider .owl-dots {
+        top: 14px;
+    }
+    .pbook-text h4 {
+        font-size: 18px;
+    }
+    .pbook-text p {
+        font-size: 14px;
+    }
+    h5.review-txt {
+        font-size: 15px;
+    }
+    .area-title {
+        margin-bottom: 35px;
+    }
+    .newBook-wrapper {
+        grid-template-columns: repeat(3, auto);
+        grid-gap:0 20px;
+    }
+    .newBook-wrapper .pbook-text h4 {
+        font-size: 18px;
+    }
+    .copyright p {
+        font-size: 16px;
+    }
+    .copyright ul li a {
+        font-size: 16px;
+    }
+    .details-txt h2 {
+        font-size: 30px;
+    }
+    .book_details_content {
+        width: 70%;
+        padding: 0;
+        padding-left: 25px;
+    }
+    .details-txt p {
+        letter-spacing: 0;
+        line-height: 25px;
+        font-size: 15px;
+    }
+    .book-recource li a {
+        font-size: 16px;
+    }
+    .book-recource li img {
+        margin-right: 10px;
+        width: 18px;
+    }
+    .book-recource h4 {
+        padding: 15px 20px;
+        box-shadow: 0 5px 10px #1b363866;
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+    .stratagy h5 {
+        font-size: 22px;
+    }
+    .resource-right {
+        padding-left: 30px;
+    }
+    .author-info h5 {
+        font-size: 16px;
+    }
+    .banner-wrapper {
+        height: 300px;
+        padding: 0px 35px;
+    }
+    .banner-text h2 {
+        font-size: 40px;
+    }
+    .banner-text p {
+        font-size: 20px;
+    }
+    .banner-victor {
+        width: 50%;
+        padding-right: 0;
+    }
+    .filter-result-warp {
+        grid-template-columns: repeat(2, auto);
+        margin-top: 15px;
+    }
+    .filter-list {
+        display: block;
+    }
+    .layout-list {
+        margin-right: 0;
+        display: block;
+    }
+    .sidebar-wrapper {
+        padding-right: 0
+    }
+    .filter-accordion ul li a.toggle {
+        padding: 15px 15px;
+        font-size: 16px;
+    }
+    .filter_ul ul li a {
+        font-size: 15px;
+        letter-spacing: .0;
+        padding: 5px 0;
+    }
+    .pagination ul li a {
+        padding: 12px 20px;;
+        border-radius: 14px;
+        font-size: 16px;
+    }
+    .book_review ul li {
+        font-size: 15px;
+    }
+    .filter-list ul li {
+        margin-right: 15px;
+    }
+    .filter-list ul li a {
+        font-size: 14px;
+    }
+    .news-dropdown select {
+        font-size: 15px;
+        letter-spacing: 0;
+        width: 85px;
+        outline: none;
+    }
+    .reset-btn a {
+        padding: 16px;
+        font-size: 16px;
+    }
+    .goods-title h2 {
+        font-size: 32px;
+    }
+    .filter_title h2 {
+        font-size: 32px;
+    }
+    .filter-bar {
+        padding: 0 15px;
+    }
+    .filter-accordion ul li {
+        margin-bottom: 10px;
+    }
+   
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+/* SM Small Device :320px. */
+@media only screen and (max-width: 767px) {
+    .hero-victor {
+        display: none;
+    }
+    .hero-item {
+        padding: 30px 25px;
+    }
+    .hero-text {
+        width: 100%;
+        float: left;
+    }
+    .hero-left {
+        width: 100%;
+        padding-right: 0;
+    }
+    .hero-right {
+        width: 100%;
+        float: left;
+        padding-left: 0;
+        margin-top: 50px;
+    }
+    .hero-wrapper {
+        display: block;
+    }
+    .best-seller-slider {
+        height: auto;
+        padding: 25px 0;
+    }
+    .hero-text h1 {
+        font-size: 50px;
+    }
+    .hero-text h4 {
+        font-size: 24px;
+    }
+    .hero-slider {
+        height: auto;
+        padding-top: 50px;
+        padding-bottom: 100px;
+    }
+    .hero-text p {
+        font-size: 16px;
+        letter-spacing: 0;
+        line-height: 25px;
+    }
+    .hero-text {
+        text-align: center;
+    }
+    .hero-slider .owl-controls {
+        padding: 25px 20px;
+        width: 100%;
+        text-align: center;
+    }
+    .best-seller-item {
+        max-width: 235px;
+    }
+    .overview-warp {
+        display: block;
+        background: transparent;
+        padding: 0;
+        border-radius: 0;
+    }
+    .overview-left {
+        width: 100%;
+        padding-right: 0;
+    }
+    .overview_text {
+        width: 100%;
+        padding: 25px 0;
+        padding-right: 0;
+        margin-top: 25px;
+    }
+    .area-title h2 {
+        font-size: 32px;
+    }
+    .popularbook-slider .owl-dots {
+        display: none !important;
+    }
+    .popularBook-main {
+        padding: 40px 20px;
+        padding-bottom: 100px;
+        border-radius: 20px;
+    }
+    .newbokk-title {
+        display: block;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    .newbokk-title a {
+        margin-top: 25px;
+    }
+    .newBook-wrapper {
+        grid-template-columns: repeat(1, auto);
+    }
+    .most-readInfo {
+        padding: 25px 20px;
+        display: block;
+    }
+    .most-readWarp {
+        width: 100%;
+        float: left;
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+    .most-More {
+        display: grid;
+        grid-template-columns: repeat(2, auto);
+        grid-gap: 15px;
+        padding-left: 0px;
+        width: 100%;
+    }
+    .book-thumb {
+        width: 100%;
+        height: auto;
+        margin-bottom: 25px;
+    }
+    .most-content {
+        width: 100%;
+        padding: 0;
+        padding-right: 0;
+    }
+    .most-content h3 {
+        font-size: 24px;
+    }
+    .most-content p {
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0;
+    }
+    .footer_widget_one {
+        width: 100%;
+        padding-right: 0;
+        float: left;
+        margin-bottom: 50px;
+    }
+    .social-link ul li a {
+        width: 45px;
+        height: 45px;
+        line-height: 50px;
+        font-size: 16px;
+    }
+    .social-link {
+        margin-top: 35px;
+    }
+    .footer-main {
+        padding: 40px 0;
+    }
+    .footer-widget_three {
+        width: 100%;
+        float: left;
+        text-align: center;
+        margin-top: 50px;
+    }
+    .appbtn {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .appbtn .common-btn {
+        padding: 14px 25px;
+        border-radius: 10px;
+        font-weight: 500;
+        font-size: 16px;
+        letter-spacing: 0;
+        display: inline-block !important;
+        width: auto !important;
+    }
+    .copyright {
+        padding: 25px 0;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
+    }
+    .copyright ul li {
+        display: inline;
+        margin-left: 0;
+        margin: 0 10px;
+    }
+    .copyright ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    .copyright {
+        text-align: center;
+    }
+    .footer_widget_two {
+        display: none;
+    }
+    .footer-link li a {
+        font-size: 15px;
+    }
+    .copyright p {
+        font-size: 16px;
+    }
+    .copyright ul li a {
+        font-size: 16px;
+    }
+    .popular-newbook-area .area-title h2 {
+        font-size: 24px;
+    }
+    .popular-newbook-warp .owl-nav div {
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        font-size: 28px;
+        margin-left: 10px;
+    }
+    .popular-newbook-warp .owl-nav {
+        top: -50px;
+    }
+    .area-title.text-left {
+        text-align: left !important;
+        margin-bottom: 15px;
+    }
+    .popularBook-main .container {
+        padding: 0;
+    }
+    .most-content p {
+        font-size: 15px;
+        line-height: 22px;
+        letter-spacing: 0;
+    }
+    .common-btn {
+        font-size: 16px;
+    }
+    .logo img {
+        width: 80px;
+    }
+    .header-top-right {
+        display: none;
+    }
+    .header-top-left ul li {
+        display: inline-block;
+        margin-right: 0;
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+    .header-top-left li i {
+        margin-right: 5px;
+    }
+    .header-top-left ul {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+    .header-topbar {
+        display: block;
+    }
+    .slideMenu ul li a {
+        font-size: 16px;
+        padding: 3px 0;
+    }
+    .best-seller-item h2 {
+        font-size: 30px;
+    }
+    .best-seller-item a {
+        width: 170px;
+        height: 50px;
+        font-size: 16px;
+        line-height: 48px;
+        border-radius: 12px;
+    }
+    .hero-text p br {
+        display: none;
+    }
+    .overview_text h2 {
+        font-size: 24px;
+    }
+    .overview_text h2 br{
+        display: none;
+    }
+    .overview-btn .common-btn {
+        padding: 14px 25px;
+        font-size: 16px;
+    }
+    .tab-menu ul li a {
+        padding: 14px 30px;
+        font-size: 16px;
+    }
+    .popularbook-slider .owl-nav div {
+        width: 50px;
+        height: 50px;
+        line-height: 48px;
+        font-size: 28px;
+        margin-left: 0;
+        position: relative;
+        margin: 0 10px;
+    }
+    .popularbook-slider .owl-prev {
+        left: 0;
+    }
+    .popularbook-slider .owl-next {
+        right: 0;
+    }
+    .popularBook-main {
+        padding-bottom: 50px;
+    }
+    .area-title {
+        margin-bottom: 30px;
+    }
+    .hero-area {
+        padding: 35px 0;
+        display: inline-block;
+        width: 100%;
+    }
+    .tab-menu ul li a {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+    .tab-menu ul li {
+        list-style-type: none;
+        display: inline-block;
+        margin: 15px 5px;
+    }
+    .newbokk-title h2 {
+        font-size: 36px;
+    }
+    .book-preview {
+        width: 100%;
+    }
+    .book_details_content {
+        width: 100%;
+        padding: 0;
+        padding-left: 0;
+    }
+    .book_details-wrapper {
+        display: block;
+    }
+    .details-txt h2 {
+        font-size: 32px;
+    }
+    .resource-left {
+        width: 100%;
+    }
+    .resource-right {
+        width: 100%;
+        padding-left: 0;
+    }
+    .book-resouce-wrapper {
+        padding: 50px 0;
+        display: block;
+    }
+    .details-txt p {
+        letter-spacing: 0;
+    }
+    .book_review ul li {
+        font-size: 14px;
+    }
+    .book_review h5 {
+        font-size: 16px;
+    }
+    .author-info img {
+        width: 45px;
+        border-radius: 10px;
+    }
+    .details-txt p {
+        font-size: 13px;
+    }
+    .author-info h5 {
+        font-size: 14px;
+    }
+    .book-recource h4 {
+        padding: 15px 20px;
+        font-size: 20px;
+    }
+    .book-recource li a {
+        font-size: 18px;
+    }
+    .author-info {
+        margin-right: 20px;
+    }
+    .author-info:last-child {
+        margin: 0;
+    }
+    .breakcome-area p {
+        font-size: 14px;
+    }
+    .banner-victor {
+        display: none;
+    }
+    .banner-wrapper {
+        height: 220px;
+        padding: 0px 30px;
+    }
+    .banner-left {
+        justify-content: center;
+    }
+    .gold-wrapper {
+        display: block;
+    }
+    .side-content-wrapper {
+        width: 100%;
+        padding-left: 0;
+    }
+    .banner-text h2 {
+        font-size: 40px;
+    }
+    .banner-text p {
+        font-size: 22px;
+    }
+    .banner-left {
+        width: 100%;
+        height: 100%;
+    }
+    .banner-wrapper:after {
+        background: #1B3638;
+    }
+    .banner-text {
+        text-align: center;
+    }
+    .filter_title h2 {
+        font-size: 32px;
+    }
+    .goods-title h2 {
+        font-size: 32px;
+    }
+    .fixed_sidebar {
+        position: fixed;
+        width: 300px;
+        box-shadow: 0 0 15px #00000024;
+        background-color: #fff;
+        z-index: 9;
+        left: -100%;
+        top: 50%;
+        padding:30px 15px;
+        border-radius: 0 10px 10px 0;
+        height: 90%;
+        overflow-y: scroll;
+        transform: translateY(-50%);
+        transition: .3s;
+        visibility: hidden;
+    }
+    .filter-accordion ul li a.toggle {
+        font-size: 20px;
+    }
+    .filter_x {
+        display: inline-block;
+        position: absolute;
+        padding: 10px 12px;
+        font-weight: 700;
+        right: 0;
+        top: 0;
+    }
+    .filter_x i {
+        margin-left: 5px;
+    }
+    .filter-list {
+        display: none;
+    }
+    .fTrigger{
+        display: inline-block;
+    }
+    .layout-list {
+        margin-right: 15px;
+        display: none;
+    }
+    .newst-item {
+        padding: 20px 0;
+        border-left: none;
+    }
+    .fixed_sidebar.active {
+        left: 0;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .sidebar-wrapper {
+        padding-right: 0;
+        width: 100%;
+    }
+    .filter-result-warp {
+        margin: 35px 0;
+        display: grid;
+        grid-template-columns: repeat(1, auto);
+        grid-gap: 0;
+    }
+    .pagination ul li a {
+        padding: 10px 15px;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+    .pagination ul li {
+        display: inline;
+        margin-right: 0;
+        margin: 0 2px;
+    }
+    .pagination {
+        text-align: center;
+    }
+    .news-dropdown select {
+        font-size: 16px;
+        letter-spacing: 0px;
+        width: 90px;
+        outline: none;
+    }
+    .goods-title h2 {
+        font-size: 28px;
+    }
+    .filter-accordion ul li a.toggle {
+        font-size: 18px;
+    }
+    .reset-btn a {
+        font-size: 16px;
+    }
+    .codeplay-ck .container-ck p {
+        font-size: 14px;
+    }
+    .category-checklist {
+        padding: 25px 15px;
+        grid-gap: 10px;
+    }
+    .filter_ul ul li a {
+        font-size: 16px;
+        padding: 4px 0;
+    }
+
+    .link-footer-warp {
+        display: inline-block;
+        background: #30484A;
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+    .link-footer-warp h4 {
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        background: #0A9852;
+        padding: 15px 15px;
+        font-size: 20px;
+        margin: 0;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .link-footer-warp ul {
+        margin: 0;
+        list-style: none;
+        padding: 15px;
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        opacity: 1;
+        visibility: hidden;
+        transition: .3s;
+        display: none;
+        grid-gap: 15px;
+    }
+    
+    .link-footer-warp ul li {
+        display: inline-block;
+    }
+    
+    .link-footer-warp li a {
+        color: #fff;
+        font-size: 14px;
+    }
+    .link-footer-warp ul.active {
+        opacity: 1;
+        visibility: visible;
+        display: grid;
+    }
+    .link-footer-warp h4 i {
+        font-size: 28px;
+    }
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* SM Small Device :550px. */
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+    .hero-text p br {
+        display: block;
+    }
+  
+    
+    
+ 
+}
